@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Welcome Java Batch</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to right, #1d2671, #c33764);
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .welcome-container {
+            background-color: white;
+            padding: 40px;
+            border-radius: 12px;
+            text-align: center;
+            width: 450px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+        }
+
+        h1 {
+            color: #1d2671;
+        }
+
+        p {
+            font-size: 16px;
+            margin: 20px 0;
+        }
+
+        button {
+            padding: 12px 25px;
+            font-size: 16px;
+            border: none;
+            background-color: #1d2671;
+            color: white;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #c33764;
+        }
+
+        #message {
+            margin-top: 20px;
+            color: green;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="welcome-container">
+        <h1>🎉 Welcome 55<sup>th</sup> Batch Java Students 🎉</h1>
+
+        <p>
+            We warmly welcome you to the <strong>Java Programming</strong> course.
+            Get ready to explore core Java, advanced concepts, and real-time projects.
+        </p>
+
+        <button onclick="showMessage()">Start Your Java Journey</button>
+
+        <h3 id="message"></h3>
+    </div>
+
+    <script>
+        function showMessage() {
+            document.getElementById("message").innerText =
+                "🚀 Best Wishes to the 55th Batch! Happy Coding with Java!";
+        }
+    </script>
+
+</body>
+</html>
